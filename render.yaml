@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: spsw-api-estudiantes
+    runtime: java
+    buildCommand: ./mvnw clean package -DskipTests
+    startCommand: java -Dserver.port=$PORT -jar target/spsw-0.0.1-SNAPSHOT.jar
+    envVars:
+      - key: JAVA_VERSION
+        value: 21
